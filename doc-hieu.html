@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Đọc – Hiểu Văn Bản</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="doc-hieu">
+  <h2 class="title">II. ĐỌC – HIỂU VĂN BẢN</h2>
+
+  <div class="content">
+    <div class="poem">
+
+      <!-- KHỔ 1 -->
+      <p onclick="openSentence('cau1')">
+        Sao anh không về chơi
+        <span class="keyword red" onclick="openWord(event,'thon-vi')">thôn Vĩ</span>?
+      </p>
+
+      <p onclick="openSentence('cau2')">
+        Nhìn
+        <span class="keyword" onclick="openWord(event,'nang')">nắng</span>
+        hàng cau
+        <span class="keyword" onclick="openWord(event,'nang-moi')">nắng mới</span> lên
+      </p>
+
+      <p onclick="openSentence('cau3')">
+        Vườn ai
+        <span class="keyword" onclick="openWord(event,'muot')">mướt</span> quá
+        <span class="keyword" onclick="openWord(event,'xanh-ngoc')">xanh như ngọc</span>
+      </p>
+
+      <p onclick="openSentence('cau4')">
+        Lá trúc che ngang
+        <span class="keyword" onclick="openWord(event,'mat-chu-dien')">mặt chữ điền</span>
+      </p>
+
+      <br>
+
+      <!-- KHỔ 2 -->
+      <p onclick="openSentence('cau5')">
+        Gió theo lối gió, mây đường mây
+      </p>
+
+      <p onclick="openSentence('cau6')">
+        Dòng nước
+        <span class="keyword" onclick="openWord(event,'buon-thiu')">buồn thiu</span>,
+        hoa bắp
+        <span class="keyword" onclick="openWord(event,'lay')">lay</span>
+      </p>
+
+      <p onclick="openSentence('cau7')">
+        Thuyền ai đậu bến
+        <span class="keyword" onclick="openWord(event,'song-trang')">sông trăng</span> đó
+      </p>
+
+      <p onclick="openSentence('cau8')">
+        Có chở trăng về
+        <span class="keyword red" onclick="openWord(event,'kip')">kịp</span> tối nay?
+      </p>
+
+      <br>
+
+      <!-- KHỔ 3 -->
+      <p onclick="openSentence('cau9')">
+        <span class="keyword" onclick="openWord(event,'mo')">Mơ</span>
+        khách đường xa, khách đường xa
+      </p>
+
+      <p onclick="openSentence('cau10')">
+        Áo em
+        <span class="keyword" onclick="openWord(event,'trang-qua')">trắng quá</span>
+        nhìn không ra
+      </p>
+
+      <p onclick="openSentence('cau11')">
+        Ở đây
+        <span class="keyword" onclick="openWord(event,'suong-khoi')">sương khói</span>
+        mờ nhân ảnh
+      </p>
+
+      <p onclick="openSentence('cau12')">
+        Ai biết tình ai có
+        <span class="keyword red" onclick="openWord(event,'dam-da')">đậm đà</span>?
+      </p>
+
+    </div>
+  </div>
+</section>
+
+<!-- POPUP (BẮT BUỘC PHẢI CÓ) -->
+<div id="popup" class="popup" onclick="closePopup()">
+  <div class="popup-box" onclick="event.stopPropagation()">
+    <span class="close" onclick="closePopup()">×</span>
+
+    <div id="popup-text"></div>
+
+    <!-- NÚT QUAY LẠI -->
+    <button class="back-btn" onclick="closePopup()">Quay lại</button>
+  </div>
+</div>
+
+
+<script src="popup.js"></script>
+</body>
+</html>

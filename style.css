@@ -1,0 +1,258 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ===== BODY ===== */
+body {
+  margin: 0;
+  padding: 40px;
+  background-color: #f5efe6; /* be nhạt */
+  color: #3b2f2f;
+  line-height: 1.8;
+}
+
+/* ===== TIÊU ĐỀ ===== */
+.title {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 28px;
+  letter-spacing: 1px;
+}
+
+/* ===== TRANG CHÍNH – 3 Ô ===== */
+.main-container {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #fffaf3;
+  width: 300px;
+  padding: 22px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  text-align: center;
+  overflow: hidden; /* 🔥 khóa tràn */
+}
+
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(0,0,0,0.2);
+}
+
+/* chừa chỗ cho hình ảnh */
+.img-placeholder {
+  height: 170px;              /* 🔥 cố định chiều cao */
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;           /* 🔥 không cho ảnh tràn */
+  margin-bottom: 18px;
+  background: #e6dccf;
+}
+.img-placeholder img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;          /* 🔥 ảnh tự cắt cho đẹp */
+  display: block;
+}
+
+
+/* nút đọc */
+.btn {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 10px 22px;
+  background: #c97c5d;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: 500;
+  transition: background 0.25s;
+}
+
+.btn:hover {
+  background: #b86b4a;
+}
+
+/* ===== TRANG NỘI DUNG ===== */
+.content {
+  max-width: 900px;
+  margin: auto;
+  background: #fffaf3;
+  padding: 35px 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* nút quay lại */
+.back {
+  margin-bottom: 25px;
+  display: inline-block;
+  text-decoration: none;
+  color: #c97c5d;
+  font-weight: 500;
+}
+.back-btn {
+  margin-top: 18px;
+  padding: 8px 16px;
+  border: none;
+  background: #e6dccb;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+
+
+/* ===== TỪ NGỮ ĐẶC BIỆT (PHÂN TÍCH RIÊNG) ===== */
+.keyword {
+  color: #1e90ff;            /* xanh sáng */
+  cursor: pointer;
+  font-weight: 600;
+  position: relative;
+}
+
+.keyword.red {
+  color: #e63946;            /* đỏ tươi */
+}
+
+/* hover nhẹ để biết là bấm được */
+.keyword:hover {
+  text-decoration: underline;
+}
+
+/* ===== POPUP PHÂN TÍCH ===== */
+.popup {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.popup-box {
+  background: #fffaf3;
+  padding: 24px 28px;
+  border-radius: 14px;
+  width: 420px;
+  max-width: 90%;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+  position: relative;
+}
+
+
+@keyframes fadeIn {
+  from {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.close {
+  float: right;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 18px;
+}
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 40px;
+  background-color: #f5efe6; /* be nhạt */
+  color: #3b2f2f;
+}
+
+/* tiêu đề */
+.title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* khung nội dung */
+.content {
+  max-width: 900px;
+  margin: auto;
+  background: #fffaf3;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* thơ */
+/* ===== CĂN THẲNG ĐẦU CÂU THƠ ===== */
+.poem {
+  text-align: left;          /* bỏ căn giữa */
+  max-width: 520px;          /* độ rộng vừa đọc */
+  margin: 0 auto;            /* căn giữa khối thơ */
+}
+
+.poem p {
+  margin: 12px 0;
+  padding-left: 0;           /* đảm bảo không thụt */
+  text-indent: 0;            /* KHÓA thụt đầu dòng */
+  white-space: normal;       /* reset khoảng trắng */
+}
+
+
+/* từ khóa phân tích */
+.keyword {
+  color: #1e90ff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.keyword:hover {
+  text-decoration: underline;
+}
+
+.keyword.red {
+  color: #e63946;
+}
+
+/* popup */
+.popup {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  display: none;            /* JS của bạn đang điều khiển */
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+
+.popup-box {
+  background: #fffaf3;
+  padding: 24px 28px;
+  border-radius: 14px;
+  width: 420px;
+  max-width: 90%;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+  position: relative;
+}
+
+
+.popup .close {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+
+
